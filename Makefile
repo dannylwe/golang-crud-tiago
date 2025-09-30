@@ -6,3 +6,9 @@ test:
 
 run:
 	@./bin/api
+
+dev:
+	@go run cmd/main.go
+
+start:
+	@make build; make run
