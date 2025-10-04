@@ -27,10 +27,10 @@ func initConfig() Config {
 	return Config{
 		PublicHost: getEnv("PUBLIC_HOST", "http://localhost"),
 		Port:       getEnv("PORT", "8080"),
-		DBUSer:     getEnv("DB_USER", "root"),
+		DBUSer:     getEnv("DB_USER", "user1"),
 		DBAddress:  fmt.Sprintf("%s:%s", getEnv("DB_HOST", "127.0.0.1"), getEnv("DB_PORT", "3306")),
 		DBName:     getEnv("DB_NAME", "api"),
-		DBPassword: getEnv("DB_PASSWORD", "thisIsSecure124!"),
+		DBPassword: getEnv("DB_PASSWORD", "anotherPass"),
 	}
 }
 
